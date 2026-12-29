@@ -1,0 +1,77 @@
+{
+  "recipient":"Snigdha Bandyopadhyay Chatterjee",
+  "newYear":{
+    "year":2027,
+    "month":"January",
+    "heading":"Happy New Year",
+    "heroImage":"/photos/Uss.webp",
+    "calendarImage":"/photos/Uss-3.webp",
+    "openLabel":"Open letter"
+  },
+  "award":{
+    "heading":"BEST GIRLFRIEND AWARD",
+    "intro":"this award is presented to:",
+    "signature":"With love, always",
+    "message":"You are the most precious woman I have ever had. As 2026 ends I just wanna say thank you for being in my life, listening to all my rants and being there when I needed you the most.",
+    "nextLabel":"Keep going"
+  },
+  "anniversary":{
+    "heading":"Another year, same us",
+    "year":2026,
+    "image":"/photos/Uss-1.webp",
+    "message":"2026 was full of surprises, but I am glad you were the part of this with me. Everything went smoothly. Let's move forward into next year and try to become the best versions of ourselves.",
+    "nextLabel":"Return to gifts"
+  },
+  "dearLove":{
+    "heading":"Dear Love",
+    "images":["/photos/Uss-2.webp","/photos/Uss-3.webp","/photos/Uss-4.webp"],
+    "nextLabel":"Back to gifts"
+  },
+  "letter":"As the year turns, I hope you feel just how celebrated and cherished you are. May the months ahead bring slow mornings that steady your heart, bold dreams that stretch your wings, and moments that feel like home. I wish you laughter finds you often, growth rewards your effort, and every kindness you give returns with even more warmth.\n\nHappy New Year — may everything you give the world come back brighter. Today, tomorrow, always, grateful for you and all you’re becoming.",
+  "coupons":["Unlimited hugs","Your wish","Date night","Unlimited kisses"],
+  "fireworks":{
+    "buttonLabel":"Let's see the fireworks",
+    "title":"For you, under this sky",
+    "subtitle":"Make a wish. I’ll light up the night for you.",
+    "closeLabel":"Back to our little sky"
+  },
+  "couponExperiences":[
+    {
+      "label":"Unlimited hugs",
+      "type":"hugs",
+      "image":"/coupons/hugs.gif",
+      "eyebrow":"A little comfort, on demand",
+      "caption":"Come here. This hug has no expiry date."
+    },
+    {
+      "label":"Your wish",
+      "type":"wish",
+      "image":"/coupons/wish.gif",
+      "eyebrow":"Make a wish, love",
+      "caption":"I’m right here… take your time."
+    },
+    {
+      "label":"Date night",
+      "type":"date-night",
+      "eyebrow":"একটা রাত, শুধু আমাদের",
+      "paragraphs":[
+        "শোন, তোকে একটা রাত উপহার দিতে ইচ্ছে করে।",
+        "এমন এক রাত্রি, যেখানে সময়ের কোনো তাড়া থাকবে না, ঘড়ির কাঁটাকে এগিয়ে যাওয়ার অনুমতি দিতে মন চাইবে না। শহরের সমস্ত কোলাহল পেরিয়ে আমরা দুজন থাকব আমাদের নিজস্ব একটুকরো পৃথিবীতে।",
+        "জানালার ওপারে হয়তো বৃষ্টি নামবে, দূরের আকাশে জোনাকির মতো জ্বলবে শহরের আলো। আর আমাদের মাঝে থাকবে কিছু অসমাপ্ত গল্প, কিছু অকারণ হাসি, কিছু দীর্ঘ নীরবতা।",
+        "তোকে নিয়ে কোনো সুন্দর রেস্তোরাঁয় বসতে চাই, তোর চোখের দিকে তাকিয়ে এক কাপ কফি শেষ করতে চাই। তারপর হয়তো কোনো নির্জন পথে পাশাপাশি হাঁটতে হাঁটতে তোর হাতটা নিজের হাতে তুলে নিতে চাই।",
+        "ইচ্ছে করে, সেই রাতে তোকে বারবার বলি না কতটা ভালোবাসি; বরং এমন কিছু মুহূর্ত তৈরি করি, যেগুলো তুই বহুদিন পরেও মনে করে মৃদু হেসে উঠবি।",
+        "কোনো তাড়াহুড়ো নয়, কোনো প্রত্যাশার ভার নয়। শুধু তুই, আমি আর আমাদের দুজনের জন্য বরাদ্দ কিছু সুন্দর সময়।",
+        "জানিস, জীবনে অনেক রাত আসে, আবার ভোর হয়ে হারিয়েও যায়। কিন্তু কিছু রাত স্মৃতির পাতায় এমনভাবে থেকে যায়, যেন সময় নিজেই সেখানে একটু থেমে গিয়েছিল।"
+      ],
+      "closing":"তাই বলছিলাম, কোনো এক সন্ধ্যায় আমার সঙ্গে একটু হারিয়ে যাবি? একটা রাত শুধু আমাদের নামে লিখে রাখতে চাই। যেখানে রাত শেষ হবে, অথচ একে অপরের প্রতি মায়াটা আরও একটু বেড়ে যাবে।",
+      "question":"কী বলিস, আমার সঙ্গে এমন একটা রাত কাটাবি? ❤️"
+    },
+    {
+      "label":"Unlimited kisses",
+      "type":"kisses",
+      "image":"/coupons/kisses.gif",
+      "eyebrow":"One for every little reason",
+      "caption":"Sending you a kiss now… and keeping a few thousand for later."
+    }
+  ]
+}
